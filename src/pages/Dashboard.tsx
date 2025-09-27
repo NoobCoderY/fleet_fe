@@ -31,8 +31,8 @@ const Dashboard = () => {
       const response = await axios.get(`${API_BASE_URL}/bookings/all?limit=3`);
 
       let bookings = [];
-      if (Array.isArray(response.data)) {
-        bookings = response.data;
+      if (Array.isArray(response.data.bookings)) {
+        bookings = response.data.bookings;
       }
 
       setRecentBookings(bookings);
