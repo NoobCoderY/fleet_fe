@@ -79,3 +79,13 @@ npm test
 - See `.env` files in both `backend/` and `frontend/` for configuration.
 
 ---
+
+## Example .env (Frontend)
+
+```
+VITE_API_URL=http://localhost:3000
+```
+
+---
+
+---
